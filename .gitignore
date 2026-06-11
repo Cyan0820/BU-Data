@@ -1,0 +1,54 @@
+# macOS
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node / frontend
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor / local tool state
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.qoder/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Project backups and generated data
+_backup_*/
+输出/
+输出中间数据/
+测试FBI/
+path/
+
+# Office temporary files
+~$*
